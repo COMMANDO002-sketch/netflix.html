@@ -1,0 +1,56 @@
+body{
+    background-image:url(imgi_5_NG-en-20260209-TRIFECTA-perspective_71f46a54-35dd-47b1-b547-1b01a5ac2bac_small.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    
+}
+.div1 img{
+    height: 80px;
+    width: 200px;
+    margin-left: 100px;
+}
+.div1 p{
+    color: white;
+    background-color: red;
+    margin: 5px;
+    padding: 3px;
+    font-size: 20px;
+    font-weight: 200px;
+    height: 30px;
+    width:70px;
+    margin-right: 150px;
+   
+}
+div{
+    display: flex;
+    justify-content: space-between;
+}
+.div2{
+    width: 500px;
+    height: 500px;
+    text-align: center;
+    display: block;
+    margin-left: 550px;
+    margin-top: 30px;
+    
+}
+.div2 button{
+    background-color: red;
+    padding:10px;
+    margin-left: 25px;
+    height:auto;
+    width: 145px;
+}
+.div2 #class1{
+    font-size: 25px;
+}
+.div2 #class2{
+    font-size: 20px;
+}
+.input{
+    width: 400px;
+    padding: 15px;
+    font font-size: 16px;
+    background: lo;
+}
